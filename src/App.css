@@ -1,0 +1,18 @@
+.App {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+/* .body {
+  text-align: center;
+  background-color: blue;
+} */
+
+input,
+button {
+  margin: 5px;
+  padding: 8px;
+  font-size: 1rem;
+}
